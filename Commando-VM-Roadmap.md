@@ -13,6 +13,10 @@ These changes will result in a version number increase in the second octet (0.x.
 - Add DomainPasswordSpray #2
 - Add Faction C2 #4
 - Add Python version of PoshC2 #16
+- Add Notepad++ #30
+- Ensure packages are updated #31
+- Add Gobuster #39
+- Add Wfuzz #40
 
 
 ## Long term and/or High Effort
