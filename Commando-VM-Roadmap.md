@@ -26,6 +26,7 @@ These changes will result in a version number increase in the first octet (x.0.0
 - Add Wireless pentesting support
 - Add Mobile pentesting support
 - Add Packer and Vagrant support
+- Create granular package install support so users can install select packages
 
 
 ## Ongoing
