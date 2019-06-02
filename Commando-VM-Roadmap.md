@@ -9,7 +9,7 @@ These changes will result in a version number increase in the third octet (0.0.x
 
 ## Medium term and/or Medium Effort
 These changes will result in a version number increase in the second octet (0.x.0)
-* Commando 1.3 - June 28 Release 
+Commando 1.3 - June 28 Release 
  * Fix #65
  * Fix #68
  * Add FOCA #71
